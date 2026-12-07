@@ -1,0 +1,6 @@
+{
+  "name": "The Open Theory | Premium Co-Working Space",
+  "description": "A thoughtfully designed workspace for people who think differently, create boldly and grow together. Premium co-working, private offices, and collaborative spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
